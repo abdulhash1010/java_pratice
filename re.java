@@ -2,7 +2,7 @@ import java.util.Scanner;
 
 
 
-public class switchhhhh {
+public class re{
     public static void main(String[] args) {
         //int age = 19;
         //  switch(age){
